@@ -1,0 +1,41 @@
+body{
+    background-color: #aa2a26;
+}
+
+p{
+    color: white;
+}
+
+#ceu{
+    width: 100%;
+}
+
+#pe{
+    width: 100%;
+}
+
+#tabela{
+    color: #ffd700;
+}
+
+#conteudo{
+    width: 75%;
+    float: right;
+}
+
+#menu{
+    width: 25%;
+    float: left;
+}
+
+#link{
+        color: rgb(7, 185, 7);
+}
+
+#topo{
+    float: right;
+}
+
+#creditos{
+    float: left;
+}
